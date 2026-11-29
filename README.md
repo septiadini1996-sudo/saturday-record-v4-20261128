@@ -1,6 +1,8 @@
 # The Saturday Record — fourth edition
 
-[![make.fun entry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fbadges%2Fcompetition%2Fnews-image-20261128%2Frepo%2Fseptiadini1996-sudo%252Fsaturday-record-v4-20261128&query=%24.label&label=make.fun%20entry&color=blue)](https://make.fun/bounty/news-image-20261128) [![competition](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fbadges%2Fcompetition%2Fnews-image-20261128%2Frepo%2Fseptiadini1996-sudo%252Fsaturday-record-v4-20261128&query=%24.competition&label=competition&color=purple)](https://make.fun/bounty/news-image-20261128) [![status](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmake.fun%2Fapi%2Fbadges%2Fcompetition%2Fnews-image-20261128%2Frepo%2Fseptiadini1996-sudo%252Fsaturday-record-v4-20261128&query=%24.status&label=status&color=green)](https://make.fun/bounty/news-image-20261128)
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/septiadini1996-sudo/saturday-record-v4-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/septiadini1996-sudo/saturday-record-v4-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 **One day. One page. Every story date-checked.**
 
